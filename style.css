@@ -1,0 +1,210 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#f1f5f9;
+  margin-left: 240px;
+  margin-right: 240px;
+
+}
+
+header{
+  background:none;
+  color:black;
+  padding:20px;
+  font-size: 40px;
+  font-weight:bold;
+}
+
+.container{
+  display:flex;
+  height:calc(100vh - 80px);
+}
+
+.left{
+  width: 100%;
+  background:white;
+  padding:20px;
+  overflow-y:auto;
+  border-right:1px solid #e2e8f0;
+}
+
+.right{
+  flex:1;
+  padding:30px;
+}
+
+.stats{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.stat-card{
+  flex:1;
+  background:#f8fafc;
+  padding:15px;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 2px 6px rgba(0,0,0,0.05);
+}
+
+.stat-card h3{
+  font-size:20px;
+}
+
+.stat-card p{
+  font-size:13px;
+  color:gray;
+}
+
+.tabs{
+  display:flex;
+  margin-bottom:15px;
+  
+}
+
+.tabs button{
+  flex:1;
+  border-radius: 5px;
+  padding:8px;
+  border:none;
+  cursor:pointer;
+  background:#e2e8f0;
+  font-weight:bold;
+  transition:0.3s;
+  margin: 10px;
+}
+
+.tabs button.active{
+  background:#2563eb;
+  color:white;
+}
+
+.job-card{
+  background:white;
+  padding:15px;
+  border-radius:10px;
+  margin-bottom:12px;
+  box-shadow:0 3px 8px rgba(0,0,0,0.06);
+  cursor:pointer;
+  transition:0.2s;
+  position:relative;
+}
+
+.job-card:hover{
+  transform:translateY(-3px);
+}
+
+.job-card h4{
+  margin-bottom:5px;
+}
+
+.job-card small{
+  color:gray;
+}
+
+.btn-group{
+  margin-top:10px;
+}
+
+.btn{
+  padding:6px 10px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:12px;
+  margin-right:5px;
+}
+
+.interview{
+  background:none;
+  border: 1px solid#16a34a;
+    
+  color:#16a34a;
+}
+
+.rejected{
+  background:none;
+  border: 1px solid red;
+  color:red;
+}
+
+.badge{
+  display:inline-block;
+  padding:4px 8px;
+  font-size:11px;
+  font-weight:bold;
+  border-radius:6px;
+  color:white;
+  margin-bottom:5px;
+}
+
+.interview-badge{
+  background:none;
+  border: 1px solid#16a34a;
+  color:#16a34a;
+
+;
+}
+
+.rejected-badge{
+  background:none;
+  color: red;
+  border: 1px solid red;
+}
+
+.delete-btn{
+  background:none;
+  padding-left: 5px;
+  padding-right: 5px;
+  border-radius: 5px;
+  font-size:18px;
+  cursor:pointer;
+  position:absolute;
+  top:5px;
+  right:20px;
+  border: 1px solid black;
+}
+
+.delete-btn:hover{
+  color:#dc2626;
+}
+
+.detail-box{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+  
+}
+
+@media(max-width:768px){
+  .container{
+    flex-direction:column;
+  }
+  .left{
+    width:100%;
+    height:50%;
+  }
+  .right{
+    height:50%;
+  }
+  body{
+  background:#f1f5f9;
+  margin-left: 0px;
+  margin-right: 0px;
+
+    }
+    header {
+    background: none;
+    color: black;
+    padding: 10px;
+    font-size: 30px;
+    font-weight: bold;
+}
+}
